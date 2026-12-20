@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "node initiate && next build --webpack",
-    "dev": "node initiate && next dev -p 9090",
-    "start": "node initiate && next start",
+    "build": "node init && node initiate && next build --webpack",
+    "dev": "node init && node initiate && next dev -p 9090",
+    "start": "node init && node initiate && next start",
     "typecheck": "fumadocs-mdx && tsc --noEmit",
     "postinstall": "fumadocs-mdx",
     "lint": "biome check",
