@@ -19,8 +19,8 @@
     "docPath": "apps/public/content/docs/(tracking)/sdks/nuxt.mdx"
   },
   "scripts": {
-    "build": "node init && node initiate && npx nuxt-module-build build",
-    "dev:prepare": "node init && node initiate && npx nuxt-module-build build --stub",
+    "build": "node initiate && node initiate && npx nuxt-module-build build",
+    "dev:prepare": "node initiate && node initiate && npx nuxt-module-build build --stub",
     "prepack": "npx nuxt-module-build build",
     "typecheck": "tsc --noEmit"
   },
