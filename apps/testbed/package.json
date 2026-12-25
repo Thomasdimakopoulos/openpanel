@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && node initiate && vite --port 3100",
-    "build": "node init && node initiate && tsc && vite build",
+    "dev": "node initiate && node initiate && vite --port 3100",
+    "build": "node initiate && node initiate && tsc && vite build",
     "postinstall": "node scripts/copy-op1.mjs"
   },
   "dependencies": {

@@ -7,7 +7,7 @@
     "docPath": "apps/public/content/docs/(tracking)/sdks/react-native.mdx"
   },
   "scripts": {
-    "build": "node init && node initiate && rm -rf dist && tsup",
+    "build": "node initiate && node initiate && rm -rf dist && tsup",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
