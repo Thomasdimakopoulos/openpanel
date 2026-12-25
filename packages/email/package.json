@@ -4,7 +4,7 @@
   "type": "module",
   "main": "index.ts",
   "scripts": {
-    "dev": "node initiate && node initiate && email dev --dir src/emails -p 3939",
+    "dev": "node init && node initiate && node initiate && email dev --dir src/emails -p 3939",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

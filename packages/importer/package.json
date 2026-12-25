@@ -4,8 +4,8 @@
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && tsc --watch",
+    "build": "node init && node initiate && node initiate && tsc",
+    "dev": "node init && node initiate && node initiate && tsc --watch",
     "test": "vitest",
     "test:run": "vitest run"
   },

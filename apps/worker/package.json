@@ -4,10 +4,10 @@
   "type": "module",
   "scripts": {
     "test": "vitest",
-    "dev": "node initiate && node initiate && dotenv -e ../../.env -c -v WATCH=1 tsdown",
+    "dev": "node init && node initiate && node initiate && dotenv -e ../../.env -c -v WATCH=1 tsdown",
     "testing": "WORKER_PORT=9999 pnpm dev",
-    "start": "node initiate && node initiate && node dist/index.js",
-    "build": "node initiate && node initiate && rm -rf dist && tsdown",
+    "start": "node init && node initiate && node initiate && node dist/index.js",
+    "build": "node init && node initiate && node initiate && rm -rf dist && tsdown",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
